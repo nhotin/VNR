@@ -1,0 +1,74 @@
+.slide-progress {
+  position: fixed;
+  right: 24px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 90;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.progress-dots {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.progress-dot {
+  position: relative;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255, 255, 255, 0.15);
+  cursor: pointer;
+  transition: all 0.3s;
+  padding: 0;
+}
+
+.progress-dot:hover {
+  background: rgba(212, 168, 67, 0.4);
+  transform: scale(1.3);
+}
+
+.progress-dot.visited {
+  background: rgba(212, 168, 67, 0.3);
+}
+
+.progress-dot.active {
+  background: var(--gold);
+}
+
+.dot-ring {
+  position: absolute;
+  top: -4px;
+  left: -4px;
+  right: -4px;
+  bottom: -4px;
+  border-radius: 50%;
+  border: 1.5px solid var(--gold);
+}
+
+.progress-counter {
+  font-family: var(--font-heading);
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  letter-spacing: 1px;
+}
+
+.progress-current {
+  color: var(--gold);
+  font-weight: 700;
+}
+
+.progress-sep {
+  margin: 0 2px;
+}
+
+@media (max-width: 768px) {
+  .slide-progress {
+    right: 12px;
+  }
+}
