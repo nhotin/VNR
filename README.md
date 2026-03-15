@@ -1,16 +1,48 @@
-# React + Vite
+# 🇻🇳 Cơ chế Bao cấp Việt Nam 1975–1986: Tất yếu hay Sai lầm?
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> Bài thuyết trình tương tác — Môn **Lịch sử Việt Nam (VNR)** | Đại học FPT
 
-Currently, two official plugins are available:
+## 📖 Giới thiệu
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Dự án này là một bài thuyết trình web tương tác, phân tích **cơ chế kinh tế bao cấp** tại Việt Nam giai đoạn 1975–1986. Nội dung trả lời câu hỏi kiến tạo:
 
-## React Compiler
+> *"Cơ chế bao cấp — Tất yếu hay Sai lầm?"*
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 📋 Nội dung chính
 
-## Expanding the ESLint configuration
+| Phần | Chủ đề |
+|------|--------|
+| 1 | Bối cảnh lịch sử sau 1975 |
+| 2 | Tiến trình thống nhất đất nước |
+| 3 | Đại hội Đảng IV (12/1976) và chủ trương kinh tế |
+| 4 | Bảo vệ chủ quyền biên giới (Tây Nam & Phía Bắc) |
+| 5 | Những bước đột phá đầu tiên (1979–1981) |
+| 6 | Trả lời câu hỏi: Tất yếu hay Sai lầm? |
+| 7 | Kết luận — Từ bế tắc đến Đổi Mới |
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Công nghệ sử dụng
+
+- **React + Vite** — Framework phát triển web
+- **Framer Motion** — Hiệu ứng chuyển cảnh và animations
+- **CSS Glassmorphism** — Thiết kế giao diện hiện đại
+- **Claude AI** — Hỗ trợ tổng hợp nội dung
+
+## 🚀 Chạy dự án
+
+```bash
+# Cài đặt dependencies
+npm install
+
+# Chạy development server
+npm run dev
+```
+
+Mở trình duyệt tại `http://localhost:5173`
+
+## 👥 Thành viên nhóm
+
+Nhóm 6 — Môn VNR, Đại học FPT
+
+---
+
+*Dự án được xây dựng phục vụ mục đích học tập và nghiên cứu.*
